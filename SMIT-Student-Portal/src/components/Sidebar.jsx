@@ -9,7 +9,7 @@ const Sidebar = () => {
   console.log("isSidebarOpen : ", isSidebarOpen);
   
   return (
-    <aside className={`h-screen p-4 bg-gray-800 transition-all ${isSidebarOpen ? 'w-[250px]' : 'w-15'}`}>
+    <aside className={`min-h-screen p-4 bg-gray-800 transition-all ${isSidebarOpen ? 'w-[250px]' : 'w-15'}`}>
       <div className="flex justify-between items-center space-y-4">
         {/* SMIT Logo */}
         <div className={`w-40 h-14 p-2 transition-all ${isSidebarOpen ? '': 'opacity-0 hidden pointer-events-none'}`}>

@@ -224,123 +224,122 @@ const RightPanel = () => {
 
 
     return (
-        <>
-            {/* RIGHT PANEL */}
-            {/* Fade in from the Right */}
-            <motion.div
-                initial={{ opacity: 0, x: 1500 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ duration: 0.9 }}
-                className={`${styles.rightPanel}  flex flex-col gap-y-5 bg-[#2C2C2A] py-4 px-4 sm:px-6 md:px-8 lg:px-9`}>
+        /* Fade in from the Right */
+        /* RIGHT PANEL */
+        <motion.div
+            initial={{ opacity: 0, x: 1500 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.9 }}
+            className={`${styles.rightPanel}  flex flex-col gap-y-5 bg-[#2C2C2A] py-4 px-4 sm:px-6 md:px-8 lg:px-9`}>
 
-                {/* for Heading */}
-                <div>
-                    <h1 className='font-medium text-2xl text-white text-wrap my-3'>Create your account</h1>
-                    <p className='text-[#9595B6] text-sm'>Step 1 of 3 — takes less than 2 minutes</p>
-                    {/* Progress Bar */}
-                    <div className="mt-1.5 h-2 bg-gray-700">
-                        <div
-                            style={{
-                                width: "33%"
-                            }}
-                        />
-                    </div>
+            {/* for Heading */}
+            <div>
+                <h1 className='font-medium text-2xl text-white text-wrap my-3'>Create your account</h1>
+                <p className='text-[#9595B6] text-sm'>Step 1 of 3 — takes less than 2 minutes</p>
+                {/* Progress Bar */}
+                <div className="mt-1.5 h-2 bg-gray-700">
+                    <div
+                        style={{
+                            width: "33%"
+                        }}
+                    />
                 </div>
+            </div>
 
-                {/* User Form */}
-                {/* Controlled Component */}
-                <form className={`${styles.formGrid}`} onSubmit={submitHandler}>
+            {/* User Form */}
+            {/* Controlled Component */}
+            <form className={`${styles.formGrid}`} onSubmit={submitHandler}>
 
-                    {/* Row-1 */}
-                    {/* <div className='flex flex-col md:flex-row gap-3 items-center'> */}
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                        {/* for First Name */}
-                        < InputField
-                            label="First name"
-                            name="firstName"
-                            value={formData.firstName}
-                            type="text"
-                            id='firstname'
-                            placeholder="Thomas"
-                            changeHandler={changeHandler}
-                            myClass={`${styles.input}`}
-                            autoComplete="given-name"
-                            pattern="[A-Za-z]{3,20}"
-                            title="Only letters allowed"
-                        />
-
-                        {/* for Last Name */}
-                        <InputField
-                            label="Last name"
-                            type="text"
-                            id='lastname'
-                            name='lastName'
-                            value={formData.lastName}
-                            placeholder="John"
-                            changeHandler={changeHandler}
-                            myClass={`${styles.input}`}
-                            autoComplete="family-name"
-                            pattern="[A-Za-z]{3,20}"
-                            title="Only letters allowed"
-                            required />
-                    </div>
-
-                    {/* Row-2 */}
-                    {/* for Email */}
-                    <InputField
-                        label="Email"
-                        type="email"
-                        id='email'
-                        name='email'
-                        value={formData.email}
-                        placeholder="John@example.com"
+                {/* Row-1 */}
+                {/* <div className='flex flex-col md:flex-row gap-3 items-center'> */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    {/* for First Name */}
+                    < InputField
+                        label="First name"
+                        name="firstName"
+                        value={formData.firstName}
+                        type="text"
+                        id='firstname'
+                        placeholder="Thomas"
                         changeHandler={changeHandler}
                         myClass={`${styles.input}`}
-                        autoComplete="email"
-                        pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+                        autoComplete="given-name"
+                        pattern="[A-Za-z]{3,20}"
+                        title="Only letters allowed"
+                    />
+
+                    {/* for Last Name */}
+                    <InputField
+                        label="Last name"
+                        type="text"
+                        id='lastname'
+                        name='lastName'
+                        value={formData.lastName}
+                        placeholder="John"
+                        changeHandler={changeHandler}
+                        myClass={`${styles.input}`}
+                        autoComplete="family-name"
+                        pattern="[A-Za-z]{3,20}"
+                        title="Only letters allowed"
+                        required />
+                </div>
+
+                {/* Row-2 */}
+                {/* for Email */}
+                <InputField
+                    label="Email"
+                    type="email"
+                    id='email'
+                    name='email'
+                    value={formData.email}
+                    placeholder="John@example.com"
+                    changeHandler={changeHandler}
+                    myClass={`${styles.input}`}
+                    autoComplete="email"
+                    pattern="^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+                    title="Letters & Numbers allowed"
+                    required />
+
+                {/* Row-3 */}
+                {/* for Password */}
+                <div className='relative'>
+                    <InputField
+                        label="Password"
+                        type={isPasswordVisible ? "text" : "password"}
+                        id='password'
+                        name='password'
+                        value={formData.password}
+                        changeHandler={changeHandler}
+                        myClass={`${styles.input}`}
+                        autoComplete="new-password"
+                        pattern="[A-Za-z0-9]{7,15}"
                         title="Letters & Numbers allowed"
                         required />
+                    <button onClick={togglePasswordVisibility} type='button' className='absolute right-3 bottom-3 text-[#9595B6] cursor-pointer'>
+                        {
+                            isPasswordVisible ? <TbEyeClosed size={20} /> : <TbEye size={20} />
+                        }
+                    </button>
+                </div>
+                {/* Password Strength in words */}
+                <p className='text-center font-medium font-mono text-sm text-white mt-1'>
+                    {getStrengthText(passwordStrength)}
+                </p>
 
-                    {/* Row-3 */}
-                    {/* for Password */}
-                    <div className='relative'>
-                        <InputField
-                            label="Password"
-                            type={isPasswordVisible ? "text" : "password"}
-                            id='password'
-                            name='password'
-                            value={formData.password}
-                            changeHandler={changeHandler}
-                            myClass={`${styles.input}`}
-                            autoComplete="new-password"
-                            pattern="[A-Za-z0-9]{7,15}"
-                            title="Letters & Numbers allowed"
-                            required />
-                        <button onClick={togglePasswordVisibility} type='button' className='absolute right-3 bottom-3 text-[#9595B6] cursor-pointer'>
-                            {
-                                isPasswordVisible ? <TbEyeClosed size={20} /> : <TbEye size={20} />
-                            }
-                        </button>
-                    </div>
-                    {/* Password Strength in words */}
-                    <p className='text-center font-medium font-mono text-sm text-white mt-1'>
-                        {getStrengthText(passwordStrength)}
-                    </p>
-
-                    {/* Password Strength in Progress Bar */}
-                    <div className="w-full h-2 bg-gray-700 rounded mt-1.5">
-                        <div
-                            className="h-2 rounded transition-all duration-300"
-                            style={{
-                                width: `${passwordStrength * 20}%`,
-                                backgroundColor: getStrengthColor(passwordStrength)
-                            }}
-                        ></div>
-                    </div>
+                {/* Password Strength in Progress Bar */}
+                <div className="w-full h-2 bg-gray-700 rounded mt-1.5">
+                    <div
+                        className="h-2 rounded transition-all duration-300"
+                        style={{
+                            width: `${passwordStrength * 20}%`,
+                            backgroundColor: getStrengthColor(passwordStrength)
+                        }}
+                    ></div>
+                </div>
 
 
 
-                    {/* <ul className="flex flex-wrap justify-between mt-2 text-sm space-y-1">
+                {/* <ul className="flex flex-wrap justify-between mt-2 text-sm space-y-1">
                             <li>{checks.length ? "✅" : "❌"} At least 8 characters</li>
                             <li>{checks.uppercase ? "✅" : "❌"} One uppercase letter</li>
                             <li>{checks.lowercase ? "✅" : "❌"} One lowercase letter</li>
@@ -349,78 +348,77 @@ const RightPanel = () => {
                         </ul> */}
 
 
-                    {/* Row-4 */}
-                    {/* for Terms & Conditions */}
-                    <div className='flex gap-3 items-center my-1.5'>
-                        <input
-                            type="checkbox"
-                            className='bg-[#2c2c2a] border border-[rgba(108, 99, 255, 0.1)] accent-[#534AB7]' />
-                        <p className='text-[#9595B6] text-sm flex gap-x-2'>
-                            I agree to the
-                            <span className='text-[#534AB7]'>
-                                <a href="#"> Terms of Service</a>
-                            </span>
-                            and
-                            <span className='text-[#534AB7]'>Privacy Policy</span>
-                        </p>
-                    </div>
+                {/* Row-4 */}
+                {/* for Terms & Conditions */}
+                <div className='flex gap-3 items-center my-1.5'>
+                    <input
+                        type="checkbox"
+                        className='bg-[#2c2c2a] border border-[rgba(108, 99, 255, 0.1)] accent-[#534AB7]' />
+                    <p className='text-[#9595B6] text-sm flex gap-x-2'>
+                        I agree to the
+                        <span className='text-[#534AB7]'>
+                            <a href="#"> Terms of Service</a>
+                        </span>
+                        and
+                        <span className='text-[#534AB7]'>Privacy Policy</span>
+                    </p>
+                </div>
 
-                    {/* Row-5 */}
-                    {/* Create Account */}
-                    <motion.div
+                {/* Row-5 */}
+                {/* Create Account */}
+                <motion.div
+                    whileHover={{ scale: 1.03 }}
+                    whileTap={{ scale: 0.97 }}>
+                    <button
+                        type='submit'
+                        className={`${styles.input} ${styles.account} w-full flex justify-center items-center gap-2 text-white text-2xl font-mono font-medium cursor-pointer`}
+                    >
+                        <TbArrowRight size={20} />
+                        {loading ? "Creating..." : "Create Account"}
+                    </button>
+                </motion.div>
+
+                {/* Row-6 */}
+                {/* More Options for Signup */}
+                <div className='flex gap-x-2 items-center my-2'>
+                    <div className='h-px w-full bg-[#9595B6]'></div>
+                    <p className='text-[#9595B6] text-sm text-center w-full cursor-pointer'>or sign up with</p>
+                    <div className='h-px w-full bg-[#9595B6]'></div>
+                </div>
+
+                {/* Row-7 */}
+                {/* Signup with Google Or Github */}
+                <div className='flex sm:justify-center gap-3 items-center flex-col sm:flex-row'>
+                    <motion.button
+                        type='button'
                         whileHover={{ scale: 1.03 }}
-                        whileTap={{ scale: 0.97 }}>
-                        <button
-                            type='submit'
-                            className={`${styles.input} ${styles.account} w-full flex justify-center items-center gap-2 text-white text-2xl font-mono font-medium cursor-pointer`}
-                        >
-                            <TbArrowRight size={20} />
-                            {loading ? "Creating..." : "Create Account"}
-                        </button>
-                    </motion.div>
+                        whileTap={{ scale: 0.97 }}
+                        className={`${styles.input} flex-1 flex justify-center items-center gap-x-2 cursor-pointer`}>
+                        {/* <div className='h-7 w-7 rounded-full border-2 border-white flex justify-center items-center'>< TbBrandGoogle size={20} /></div> */}
+                        < TbBrandGoogle size={20} />
+                        <span className='text-white'>Sign up with Google</span>
+                    </motion.button>
+                    <motion.button
+                        type='button'
+                        whileHover={{ scale: 1.03 }}
+                        whileTap={{ scale: 0.97 }}
+                        className={`${styles.input} flex-1 flex justify-center items-center gap-x-2 cursor-pointer`}>
+                        {/* <div className='h-7 w-7 rounded-full border-2 border-white flex justify-center items-center'>< TbBrandGithub size={20} /></div> */}
+                        < TbBrandGithub size={20} />
+                        <span className='text-white'>Sign up with Github</span>
+                    </motion.button>
+                </div>
 
-                    {/* Row-6 */}
-                    {/* More Options for Signup */}
-                    <div className='flex gap-x-2 items-center my-2'>
-                        <div className='h-px w-full bg-[#9595B6]'></div>
-                        <p className='text-[#9595B6] text-sm text-center w-full cursor-pointer'>or sign up with</p>
-                        <div className='h-px w-full bg-[#9595B6]'></div>
-                    </div>
+                {/* Row-8 */}
+                {/* Signin Option */}
+                <div className='mt-2'>
+                    <p className='text-[#9595B6] text-sm text-center'>Already have an account? <span className='text-[#534AB7] cursor-pointer'>Sign in</span></p>
+                </div>
 
-                    {/* Row-7 */}
-                    {/* Signup with Google Or Github */}
-                    <div className='flex sm:justify-center gap-3 items-center flex-col sm:flex-row'>
-                        <motion.button
-                            type='button'
-                            whileHover={{ scale: 1.03 }}
-                            whileTap={{ scale: 0.97 }}
-                            className={`${styles.input} flex-1 flex justify-center items-center gap-x-2 cursor-pointer`}>
-                            {/* <div className='h-7 w-7 rounded-full border-2 border-white flex justify-center items-center'>< TbBrandGoogle size={20} /></div> */}
-                            < TbBrandGoogle size={20} />
-                            <span className='text-white'>Sign up with Google</span>
-                        </motion.button>
-                        <motion.button
-                            type='button'
-                            whileHover={{ scale: 1.03 }}
-                            whileTap={{ scale: 0.97 }}
-                            className={`${styles.input} flex-1 flex justify-center items-center gap-x-2 cursor-pointer`}>
-                            {/* <div className='h-7 w-7 rounded-full border-2 border-white flex justify-center items-center'>< TbBrandGithub size={20} /></div> */}
-                            < TbBrandGithub size={20} />
-                            <span className='text-white'>Sign up with Github</span>
-                        </motion.button>
-                    </div>
-
-                    {/* Row-8 */}
-                    {/* Signin Option */}
-                    <div className='mt-2'>
-                        <p className='text-[#9595B6] text-sm text-center'>Already have an account? <span className='text-[#534AB7] cursor-pointer'>Sign in</span></p>
-                    </div>
-
-                    {/* Toast Container */}
-                    <ToastContainer></ToastContainer>
-                </form>
-            </motion.div >
-        </>
+                {/* Toast Container */}
+                <ToastContainer></ToastContainer>
+            </form>
+        </motion.div >
     )
 }
 
