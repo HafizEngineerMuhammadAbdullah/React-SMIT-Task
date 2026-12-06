@@ -83,30 +83,131 @@ export const socialLinks = [
 
 
 // Projects Array of Objects with Title, Description, Tech Stack, GitHub Link, Live Link, and Gradient Background
+// export const projects = [
+//     {
+//         title: 'EcoTrack',
+//         description: 'Real-time carbon footprint tracker with interactive dashboards and AI insights.',
+//         tech: ['React', 'Node.js', 'MongoDB', 'AI'],
+//         github: '#',
+//         live: '#',
+//         gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+//     },
+//     {
+//         title: 'HealthBridge',
+//         description: 'Telemedicine platform connecting patients with doctors through secure video calls.',
+//         tech: ['Next.js', 'TypeScript', 'WebRTC', 'Tailwind'],
+//         github: '#',
+//         live: '#',
+//         gradient: 'linear-gradient(135deg, #f093fb, #f5576c)'
+//     },
+//     {
+//         title: 'FinFlow',
+//         description: 'Personal finance manager with real-time stock tracking and portfolio optimization.',
+//         tech: ['Python', 'Flask', 'React', 'D3.js'],
+//         github: '#',
+//         live: '#',
+//         gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)'
+//     },
+// ];
+
+
+// Projects Array of Objects with Title, Description, Tech Stack, GitHub Link, Live Link, and Gradient Background
 export const projects = [
     {
-        title: 'EcoTrack',
-        description: 'Real-time carbon footprint tracker with interactive dashboards and AI insights.',
-        tech: ['React', 'Node.js', 'MongoDB', 'AI'],
-        github: '#',
-        live: '#',
+        title: 'InstaClone',
+        description: 'Instagram clone with real-time messaging and social features.',
+        tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/React-SMIT-Tasks/tree/main/Instagram_App',
+        live: 'https://my-instagram-app-tan.vercel.app/',
         gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
     },
     {
-        title: 'HealthBridge',
-        description: 'Telemedicine platform connecting patients with doctors through secure video calls.',
+        title: 'SMIT Student Portal',
+        description: 'Student portal for managing academic records, assignments, and communications.',
         tech: ['Next.js', 'TypeScript', 'WebRTC', 'Tailwind'],
-        github: '#',
-        live: '#',
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/React-SMIT-Tasks/tree/main/SMIT-Student-Portal',
+        live: 'https://smit-student-portal-rho.vercel.app/',
         gradient: 'linear-gradient(135deg, #f093fb, #f5576c)'
     },
     {
-        title: 'FinFlow',
-        description: 'Personal finance manager with real-time stock tracking and portfolio optimization.',
+        title: 'Tree Planting Map App',
+        description: 'Interactive map for tracking and managing tree planting initiatives.',
         tech: ['Python', 'Flask', 'React', 'D3.js'],
-        github: '#',
-        live: '#',
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/tree-planting-map-app-using-reactleaflet',
+        live: 'https://next-js-smit-tasks.vercel.app/',
         gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)'
+    },
+    {
+        title: 'Instagram HomeClone',
+        description: 'Instagram home page clone with real-time updates and social features.',
+        tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/MyInstagramApp',
+        live: 'https://instagram-app-chi.vercel.app/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'AI Lab Assistant',
+        description: 'AI-powered assistant for managing and interacting with laboratory data and experiments.',
+        tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/firebase-authentication-project',
+        live: 'https://react-redux-firebase-project-green.vercel.app/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'Macbook Pro 2023(3D Model)',
+        description: '3D model of the latest MacBook Pro with interactive features.',
+        tech: ['React', 'Three.js', 'GSAP'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-with-React/tree/main/Apple-Macbook-Pro',
+        live: 'https://apple-mac-book-pro-sable.vercel.app/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'Circular World(3D Model)',
+        description: '3D model of a circular world with interactive features.',
+        tech: ['React', 'Three.js', 'GSAP'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-with-React/tree/main/Circular-World',
+        live: 'https://circular-world.vercel.app/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'My Nescafe Project)',
+        description: 'Nescafe project with interactive features and animations.',
+        tech: ['HTML', 'CSS', 'JS'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyNescafeProject',
+        live: 'https://hafizengineermuhammadabdullah.github.io/MyNescafeProject/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'Pixel Grid Project',
+        description: 'Pixel grid project with interactive features and animations.',
+        tech: ['HTML', 'CSS', 'JS', 'GSAP'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/Pixel-Grid-Web',
+        live: 'https://hafizengineermuhammadabdullah.github.io/Pixel-Grid-Web/index.html',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'My Weather App',
+        description: 'Weather application with interactive features and animations.',
+        tech: ['HTML', 'CSS', 'JS'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyWeatherApp',
+        live: 'https://hafizengineermuhammadabdullah.github.io/MyWeatherApp/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'My Amazon Project Clone',
+        description: 'Amazon project clone with interactive features and animations.',
+        tech: ['HTML', 'CSS'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyAmazonProjectClone',
+        live: 'https://hafizengineermuhammadabdullah.github.io/MyAmazonProjectClone/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+    },
+    {
+        title: 'My Tic Tac Toe Game',
+        description: 'Tic Tac Toe game with interactive features and animations.',
+        tech: ['HTML', 'CSS', 'JS'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/My-Tic-Tac-Toe-Game',
+        live: 'https://hafizengineermuhammadabdullah.github.io/My-Tic-Tac-Toe-Game/',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
     },
 ];
 
