@@ -119,7 +119,8 @@ export const projects = [
         tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/React-SMIT-Tasks/tree/main/Instagram_App',
         live: 'https://my-instagram-app-tan.vercel.app/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/instaclone.jpg'
     },
     {
         title: 'SMIT Student Portal',
@@ -127,7 +128,8 @@ export const projects = [
         tech: ['Next.js', 'TypeScript', 'WebRTC', 'Tailwind'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/React-SMIT-Tasks/tree/main/SMIT-Student-Portal',
         live: 'https://smit-student-portal-rho.vercel.app/',
-        gradient: 'linear-gradient(135deg, #f093fb, #f5576c)'
+        gradient: 'linear-gradient(135deg, #f093fb, #f5576c)',
+        image_url: '/projects_imgs/smit_student_portal.jpg'
     },
     {
         title: 'Tree Planting Map App',
@@ -135,7 +137,8 @@ export const projects = [
         tech: ['Python', 'Flask', 'React', 'D3.js'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/tree-planting-map-app-using-reactleaflet',
         live: 'https://next-js-smit-tasks.vercel.app/',
-        gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)'
+        gradient: 'linear-gradient(135deg, #4facfe, #00f2fe)',
+        image_url: '/projects_imgs/tree-planting-map-app.jpg'
     },
     {
         title: 'Instagram HomeClone',
@@ -143,7 +146,8 @@ export const projects = [
         tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/MyInstagramApp',
         live: 'https://instagram-app-chi.vercel.app/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/instagram_homeclone.jpg'
     },
     {
         title: 'AI Lab Assistant',
@@ -151,7 +155,8 @@ export const projects = [
         tech: ['React', 'Node.js', 'MongoDB', 'Socket.io'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/NextJS-SMIT-Tasks/tree/main/firebase-authentication-project',
         live: 'https://react-redux-firebase-project-green.vercel.app/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/ai-lab-assistant.jpg'
     },
     {
         title: 'Macbook Pro 2023(3D Model)',
@@ -159,7 +164,8 @@ export const projects = [
         tech: ['React', 'Three.js', 'GSAP'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-with-React/tree/main/Apple-Macbook-Pro',
         live: 'https://apple-mac-book-pro-sable.vercel.app/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/macbook_pro.jpg'
     },
     {
         title: 'Circular World(3D Model)',
@@ -167,7 +173,8 @@ export const projects = [
         tech: ['React', 'Three.js', 'GSAP'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-with-React/tree/main/Circular-World',
         live: 'https://circular-world.vercel.app/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/circular_world.jpg'
     },
     {
         title: 'My Nescafe Project)',
@@ -175,7 +182,8 @@ export const projects = [
         tech: ['HTML', 'CSS', 'JS'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyNescafeProject',
         live: 'https://hafizengineermuhammadabdullah.github.io/MyNescafeProject/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/nescafe.jpg'
     },
     {
         title: 'Pixel Grid Project',
@@ -183,7 +191,8 @@ export const projects = [
         tech: ['HTML', 'CSS', 'JS', 'GSAP'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/Pixel-Grid-Web',
         live: 'https://hafizengineermuhammadabdullah.github.io/Pixel-Grid-Web/index.html',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/pixel_grid.jpg'
     },
     {
         title: 'My Weather App',
@@ -191,7 +200,8 @@ export const projects = [
         tech: ['HTML', 'CSS', 'JS'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyWeatherApp',
         live: 'https://hafizengineermuhammadabdullah.github.io/MyWeatherApp/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/weather_app.jpg'
     },
     {
         title: 'My Amazon Project Clone',
@@ -199,7 +209,8 @@ export const projects = [
         tech: ['HTML', 'CSS'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/MyAmazonProjectClone',
         live: 'https://hafizengineermuhammadabdullah.github.io/MyAmazonProjectClone/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/amazon_clone.jpg'
     },
     {
         title: 'My Tic Tac Toe Game',
@@ -207,7 +218,17 @@ export const projects = [
         tech: ['HTML', 'CSS', 'JS'],
         github: 'https://github.com/HafizEngineerMuhammadAbdullah/My-Tic-Tac-Toe-Game',
         live: 'https://hafizengineermuhammadabdullah.github.io/My-Tic-Tac-Toe-Game/',
-        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)'
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/tic_tac_toe.jpg'
+    },
+    {
+        title: 'Fanta Project',
+        description: 'Fanta project with interactive features and animations.',
+        tech: ['HTML', 'CSS', 'JS', 'GSAP'],
+        github: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-Series/tree/main/Fanta_Project_With_GSAP',
+        live: 'https://github.com/HafizEngineerMuhammadAbdullah/GSAP-Series/tree/main/Fanta_Project_With_GSAP',
+        gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
+        image_url: '/projects_imgs/fanta_project.jpg'
     },
 ];
 

@@ -40,10 +40,12 @@ const Projects = () => {
               {/* For Project Card Header  */}
               <div 
                 className={styles.cardHeader}
-                style={{ background: project.gradient }}
+                // style={{ background: project.gradient }}
+                style={{ backgroundImage: project.image_url ? `url(${project.image_url})` : project.gradient }}
               >
                 {/* Project Card Icon */}
-                <div className={styles.cardIcon}>🚀</div>
+                {/* <div className={styles.cardIcon}>🚀</div> */}
+                <div className={styles.cardIcon}></div>
               </div>
               
               {/* For Project Card Body  */}

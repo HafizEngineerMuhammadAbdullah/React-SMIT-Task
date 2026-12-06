@@ -56,7 +56,10 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 120px;
+  min-height: 240px;
+  min-width: 100%;
+  background-size: cover;
+  background-position: center;
 }
 
 /* for Card Icon */
