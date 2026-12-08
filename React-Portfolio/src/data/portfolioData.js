@@ -2,6 +2,7 @@
 import { FaLinkedin, FaTwitter } from 'react-icons/fa';
 import { LuMail } from "react-icons/lu";
 import { FaUpwork } from "react-icons/fa6";
+import { LuAward, LuDatabase } from 'react-icons/lu';
 import {
     FaReact, FaNodeJs, FaPython, FaDocker,
     FaAws, FaGitAlt, FaFigma, FaHtml5
@@ -230,6 +231,47 @@ export const projects = [
         gradient: 'linear-gradient(135deg, #6c63ff, #a855f7)',
         image_url: '/projects_imgs/fanta_project.jpg'
     },
+];
+
+
+
+
+export const certifications = [
+  {
+    title: "Web and App Development",
+    issuer: "Saylani Mass IT Training",
+    date: "2026",
+    description: "Comprehensive training covering modern web development, frontend frameworks, and full-stack concepts.",
+    Icon: LuAward
+  },
+  {
+    title: "Frontend Fundamentals",
+    issuer: "Coursera / Meta",
+    date: "2026",
+    description: "Foundational concepts in HTML, CSS, JavaScript, and responsive web design.",
+    Icon: LuAward
+  },
+  {
+    title: "Data Science",
+    issuer: "NED Academy",
+    date: "2026",
+    description: "Advanced training focusing on data analytics, machine learning algorithms, and data-driven problem solving.",
+    Icon: LuDatabase
+  },
+  {
+    title: "AWS Cloud Practitioner(Certificate of Participation)",
+    issuer: "AWS Student Builder Group | UOK",
+    date: "2026",
+    description: "Introduction to cloud computing concepts and AWS services.",
+    Icon: LuAward
+  },
+  {
+    title: "Ensuring Academic Integrity in the Age of AI with Compilatio Magister+",
+    issuer: "Compilatio Magister+(A&J)",
+    date: "2026",
+    description: "How to use AI responsibly in academic work and maintain integrity,avoid misuse of AI.",
+    Icon: LuAward
+  }
 ];
 
 
