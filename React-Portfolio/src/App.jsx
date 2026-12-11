@@ -12,6 +12,7 @@ import Contact from './components/Contact/Contact';
 import Footer from './components/Footer/Footer';
 import MainFooter from './components/Footer/MainFooter';
 import BackgroundParticles from './components/ParticleJs/BackgroundParticles';
+import About from './components/About/About';
 
 // Loads the tsParticles engine ONCE for the whole app's lifetime.
 const engineInit = async (engine) => {
@@ -33,6 +34,7 @@ const AppContent = () => {
         <Cursor />
         < Navbar />
         < Hero />
+        <About />
         < Skills />
         < Projects />
         < Certifications />
